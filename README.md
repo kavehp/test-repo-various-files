@@ -1,2 +1,15 @@
-# test-repo-various-files
-ریپو تست با انواع فایل‌های مختلف - ساخته شده توسط Grok
+# ریپو تست انواع فایل‌ها
+
+این ریپو توسط Grok ساخته شده برای تست انواع فایل‌ها.
+
+## فایل‌های موجود:
+- Markdown
+- Python
+- JavaScript
+- JSON
+- YAML
+- HTML
+- CSS
+- TXT
+- CSV
+- و غیره
